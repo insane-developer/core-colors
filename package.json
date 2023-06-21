@@ -1,0 +1,27 @@
+{
+  "name": "core-colors",
+  "displayName": "core-colors",
+  "description": "Heavily based on Agola Nimbus theme with most of the colors shifted to orange and yellow tones",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.79.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "devDependencies": {
+    "@vscode/vsce": "^2.19.0"
+  },
+  "scripts": {
+    "build": "vsce package"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Core Colors",
+        "uiTheme": "vs-dark",
+        "path": "./themes/core-colors-color-theme.json"
+      }
+    ]
+  }
+}
