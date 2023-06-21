@@ -3,6 +3,11 @@
   "displayName": "core-colors",
   "description": "Heavily based on Agola Nimbus theme with most of the colors shifted to orange and yellow tones",
   "version": "0.0.1",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/insane-developer/core-colors.git"
+  },
   "engines": {
     "vscode": "^1.79.0"
   },

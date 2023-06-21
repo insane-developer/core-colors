@@ -2,8 +2,6 @@
 <!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-	<key>name</key>
-	<string>Agola Nimbus</string>
 	<key>settings</key>
 	<array>
 		<dict>
@@ -16,7 +14,7 @@
 				<key>foreground</key>
 				<string>#F0F0F0</string>
 				<key>invisibles</key>
-				<string>#D9D9D9</string>
+				<string>#D9D9D950</string>
 				<key>lineHighlight</key>
 				<string>#565C45</string>
 				<key>selection</key>
@@ -331,15 +329,5 @@ source.js comment.block.documentation.js punctuation</string>
 			</dict>
 		</dict>
 	</array>
-	<key>uuid</key>
-	<string>D8D5E82E-3D5B-46B5-B38E-8C841C21347D</string>
-	<key>colorSpaceName</key>
-	<string>sRGB</string>
-	<key>semanticClass</key>
-	<string>theme.dark.agola_nimbus</string>
-	<key>author</key>
-	<string>Fatih Kececi</string>
-	<key>comment</key>
-	<string>Color scheme for text editors</string>
 </dict>
 </plist>

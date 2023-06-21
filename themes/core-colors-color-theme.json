@@ -4,7 +4,7 @@
 		"editor.background": "#242424",
 		"editorCursor.foreground": "#FFFFFF",
 		"editor.foreground": "#F0F0F0",
-		"editorWhitespace.foreground": "#D9D9D9",
+		"editorWhitespace.foreground": "#D9D9D990",
 		"editor.lineHighlightBackground": "#565C45",
 		"editor.selectionBackground": "#A9AB8578"
 	},
